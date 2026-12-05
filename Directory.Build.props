@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Work around SourceLink commit hash validation on repos using SHA-256 object format -->
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+</Project>
